@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client-Server Architecture</title>
+</head>
+<body>
+
+    <h1>Client-Server Architecture</h1>
+
+    <h2>Introduction</h2>
+    <p>
+        Client-server architecture is a model in which a client sends
+        requests to a server and the server processes the request
+        and sends a response back to the client.
+    </p>
+
+    <h2>Working of Client-Server Architecture</h2>
+    <ol>
+        <li>The client (web browser) sends a request to the server.</li>
+        <li>The server receives and processes the request.</li>
+        <li>The server sends a response back to the client.</li>
+        <li>The browser displays the received information.</li>
+    </ol>
+
+    <h2>HTTP Request and Response</h2>
+    <p>
+        HTTP stands for Hypertext Transfer Protocol. It is used
+        for communication between a web browser and a web server.
+    </p>
+
+    <h3>Request</h3>
+    <p>
+        An HTTP request is sent by the client to ask the server
+        for some information or resource.
+    </p>
+
+    <h3>Response</h3>
+    <p>
+        An HTTP response is sent by the server back to the client
+        containing the requested information or status.
+    </p>
+
+    <h2>Observe HTTP Request and Response</h2>
+    <button onclick="getData()">Send Request to Server</button>
+
+    <h3>Server Response:</h3>
+    <pre id="output">Click the button to see server response.</pre>
+
+    <script>
+        function getData() {
+            fetch("https://jsonplaceholder.typicode.com/posts/1")
+                .then(response => {
+                    console.log("HTTP Status:", response.status);
+                    console.log("HTTP Response:", response);
+                    return response.json();
+                })
+                .then(data => {
+                    document.getElementById("output").textContent =
+                        JSON.stringify(data, null, 2);
+                })
+                .catch(error => {
+                    document.getElementById("output").textContent =
+                        "Request failed: " + error;
+                });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    margin: 0;
+}
+
+/* Element Selector */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Element Selector */
+h2 {
+    color: darkblue;
+}
+
+/* Class Selector */
+.profile {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid lightgray;
+}
+
+/* Class Selector */
+.info {
+    font-size: 18px;
+    color: green;
+}
+
+/* ID Selector */
+#intro {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Combined Selector */
+.profile .heading {
+    text-align: center;
+    color: purple;
+}
+
+/* Attribute Selector */
+p[data-level="beginner"] {
+    color: darkgreen;
+    background-color: #e0f2e9;
+    padding: 8px;
+}
+
+/* Attribute Selector */
+p[data-level="learning"] {
+    color: darkorange;
+    background-color: #fff0dc;
+    padding: 8px;
+}
+
+/* Combined Selector */
+.profile p.highlight {
+    background-color: lightyellow;
+    padding: 10px;
+    border-left: 4px solid orange;
+}
+
+/* Class Selector */
+.skill {
+    font-weight: bold;
+}
+
+/* Element Selector */
+li {
+    margin: 8px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}

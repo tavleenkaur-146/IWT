@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website - Debugging</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #163b65;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #222;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* Main content */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        .welcome {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .welcome h2 {
+            color: #163b65;
+        }
+
+        /* Cards */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #163b65;
+        }
+
+        .card a {
+            display: inline-block;
+            background-color: #163b65;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        .card a:hover {
+            background-color: #0d2743;
+        }
+
+        /* Contact section */
+        .contact {
+            background-color: white;
+            margin-top: 25px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College of Technology</h1>
+        <p>Learning Today, Leading Tomorrow</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome" id="home">
+            <h2>Welcome to Our College</h2>
+            <p>
+                ABC College of Technology provides quality education,
+                modern facilities and opportunities for students to grow.
+            </p>
+            <p>
+                Explore our courses, facilities and campus information
+                through this website.
+            </p>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Our Courses</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>B.Tech</h3>
+                    <p>Bachelor of Technology program.</p>
+                    <a href="#contact">Enquire Now</a>
+                </div>
+
+                <div class="card">
+                    <h3>BBA</h3>
+                    <p>Bachelor of Business Administration program.</p>
+                    <a href="#contact">Enquire Now</a>
+                </div>
+
+                <div class="card">
+                    <h3>B.Com</h3>
+                    <p>Bachelor of Commerce program.</p>
+                    <a href="#contact">Enquire Now</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="welcome">
+            <h2>College Facilities</h2>
+            <ul>
+                <li>Modern Computer Labs</li>
+                <li>Library</li>
+                <li>Sports Facilities</li>
+                <li>Wi-Fi Campus</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@abccollege.edu</p>
+            <p>Phone: 9876543210</p>
+
+            <form id="contactForm">
+                <label for="studentName">Your Name:</label><br>
+                <input type="text" id="studentName" required>
+                <br><br>
+
+                <label for="studentEmail">Your Email:</label><br>
+                <input type="email" id="studentEmail" required>
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ABC College of Technology. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Form validation and feedback
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("message").textContent =
+                "Form submitted successfully!";
+
+            document.getElementById("message").style.color = "green";
+        });
+    </script>
+
+</body>
+</html>
