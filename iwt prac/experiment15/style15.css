@@ -1,0 +1,166 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    font-size: 1rem;
+}
+
+/* Header */
+header {
+    background-color: #1b263b;
+    color: white;
+    text-align: center;
+    padding: 3vh 2vw;
+}
+
+header h1 {
+    font-size: 5vw;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation */
+nav {
+    background-color: #354b68;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+    background-color: #526b8a;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+/* Featured News */
+.featured {
+    margin-bottom: 2rem;
+}
+
+.featured h2,
+.news-section h2 {
+    color: #1b263b;
+    border-bottom: 2px solid #354b68;
+    padding-bottom: 0.5rem;
+}
+
+.featured-news {
+    background-color: white;
+    padding: 2rem;
+    border-left: 5px solid #e09b36;
+}
+
+/* News Cards Container */
+.news-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+/* News Card */
+.news-card {
+    background-color: white;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    flex: 1 1 250px;
+}
+
+.news-card h3 {
+    color: #354b68;
+}
+
+.news-card p {
+    line-height: 1.6;
+}
+
+.news-card a {
+    display: inline-block;
+    color: #174b8b;
+    margin-top: 0.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1b263b;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Tablet Breakpoint */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 7vw;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .news-container {
+        gap: 1rem;
+    }
+
+    .news-card {
+        flex: 1 1 40%;
+    }
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 9vw;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        width: 95%;
+        margin: 1rem auto;
+    }
+
+    .news-container {
+        flex-direction: column;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+    .featured-news {
+        padding: 1rem;
+    }
+}

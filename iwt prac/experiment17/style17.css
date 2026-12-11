@@ -1,0 +1,153 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f3f5f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Intro Section */
+.intro {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Cards Section */
+.cards-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Cards */
+.card {
+    width: 250px;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid lightgray;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px lightgray;
+    transition: transform 0.5s, background-color 0.5s;
+}
+
+.icon {
+    font-size: 50px;
+}
+
+/* Transform: Rotate */
+.rotate-card:hover {
+    transform: rotate(5deg);
+    background-color: #e8f0ff;
+}
+
+/* Transform: Scale */
+.scale-card:hover {
+    transform: scale(1.1);
+    background-color: #e8fff0;
+}
+
+/* Transform: Translate */
+.move-card:hover {
+    transform: translateY(-15px);
+    background-color: #fff4e5;
+}
+
+/* Button Transition */
+.button-section {
+    text-align: center;
+    padding: 30px;
+}
+
+.animated-button {
+    background-color: navy;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.4s, transform 0.4s;
+}
+
+.animated-button:hover {
+    background-color: royalblue;
+    transform: scale(1.1);
+}
+
+/* Keyframe Animation Section */
+.animation-section {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Moving Box */
+.moving-box {
+    width: 150px;
+    padding: 20px;
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 20px auto;
+    animation: moveBox 3s infinite alternate ease-in-out;
+}
+
+/* Keyframes */
+@keyframes moveBox {
+    from {
+        transform: translateX(-100px);
+    }
+
+    to {
+        transform: translateX(100px);
+    }
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

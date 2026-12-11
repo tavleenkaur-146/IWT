@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Portal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #173b68;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #24558b;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 25px;
+            width: 85%;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        h2 {
+            color: #173b68;
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 25px;
+            line-height: 2;
+        }
+
+        button {
+            background-color: #24558b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #173b68;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input, select {
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        .feedback {
+            color: green;
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: #173b68;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Student Portal</h1>
+        <p>Welcome to the Student Portal</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#register">Registration</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to ABC College. Access your academic information here.</p>
+        <button>Explore More</button>
+    </section>
+
+    <section id="about">
+        <h2>About College</h2>
+        <p>ABC College provides quality education and modern learning facilities.</p>
+    </section>
+
+    <section id="courses">
+        <h2>Available Courses</h2>
+        <ul>
+            <li>BCA</li>
+            <li>B.Tech</li>
+            <li>BBA</li>
+            <li>MCA</li>
+        </ul>
+    </section>
+
+    <section id="register">
+        <h2>Student Registration</h2>
+
+        <form>
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Course:</label>
+            <select>
+                <option>Select Course</option>
+                <option>BCA</option>
+                <option>B.Tech</option>
+                <option>BBA</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p class="feedback">Please fill all details correctly.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@abccollege.com</p>
+        <p>Phone: 9876543210</p>
+    </section>
+
+    <footer>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

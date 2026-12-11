@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f0fa;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px #d1c8df;
+        }
+
+        header {
+            background: #6741a5;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .form-content {
+            padding: 25px;
+        }
+
+        h2 {
+            color: #6741a5;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 7px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .choice {
+            width: auto;
+        }
+
+        .radio-label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        button {
+            background: #6741a5;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4e2c83;
+        }
+
+        button[type="reset"] {
+            background: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Job Application Form</h1>
+        <p>Apply for your desired position</p>
+    </header>
+
+    <div class="form-content">
+
+        <form>
+
+            <h2>Personal Information</h2>
+
+            <label>Full Name</label>
+            <input type="text" name="name"
+                   placeholder="Enter full name"
+                   minlength="3"
+                   maxlength="40"
+                   pattern="[A-Za-z ]+"
+                   required>
+
+            <label>Email Address</label>
+            <input type="email" name="email"
+                   placeholder="Enter email"
+                   required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone"
+                   placeholder="10 digit number"
+                   pattern="[0-9]{10}"
+                   required>
+
+            <label>Date of Birth</label>
+            <input type="date" name="dob"
+                   max="2008-12-31"
+                   required>
+
+            <h2>Job Details</h2>
+
+            <label>Position Applied For</label>
+            <select name="position" required>
+                <option value="">Select Position</option>
+                <option>Web Developer</option>
+                <option>Graphic Designer</option>
+                <option>Software Developer</option>
+                <option>Data Analyst</option>
+            </select>
+
+            <label>Experience (in years)</label>
+            <input type="number" name="experience"
+                   min="0" max="30" required>
+
+            <label>Employment Type</label>
+
+            <label class="radio-label">
+                <input class="choice" type="radio"
+                       name="employment" value="Full Time" required>
+                Full Time
+            </label>
+
+            <label class="radio-label">
+                <input class="choice" type="radio"
+                       name="employment" value="Part Time">
+                Part Time
+            </label>
+
+            <label>Skills</label>
+
+            <label class="radio-label">
+                <input class="choice" type="checkbox" name="skills" value="HTML">
+                HTML
+            </label>
+
+            <label class="radio-label">
+                <input class="choice" type="checkbox" name="skills" value="CSS">
+                CSS
+            </label>
+
+            <label class="radio-label">
+                <input class="choice" type="checkbox" name="skills" value="JavaScript">
+                JavaScript
+            </label>
+
+            <label>Upload Resume</label>
+            <input type="file" name="resume"
+                   accept=".pdf,.doc,.docx" required>
+
+            <label>Why should we hire you?</label>
+            <textarea name="message" rows="4"
+                      minlength="20" maxlength="300"
+                      placeholder="Write a short introduction..."
+                      required></textarea>
+
+            <button type="submit">Apply Now</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

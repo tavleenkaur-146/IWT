@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Website</title>
+    <meta name="description" content="Official college events and activities website">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#home {
+    background: #eaf2ff;
+    padding: 70px 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #173b70;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.event {
+    display: inline-block;
+    background: #f1f1f1;
+    padding: 25px;
+    margin: 15px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    .event {
+        width: 90%;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Welcome to Our College Events</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to ABC College</h2>
+        <p>Explore exciting events, activities and opportunities.</p>
+        <a href="#events" class="btn">Explore Events</a>
+    </section>
+
+    <section id="events">
+        <h2>Upcoming Events</h2>
+
+        <div class="event">
+            <h3>Tech Fest</h3>
+            <p>Explore technology and innovation.</p>
+        </div>
+
+        <div class="event">
+            <h3>Cultural Fest</h3>
+            <p>Enjoy music, dance and cultural activities.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>ABC College provides quality education and opportunities for students.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@abccollege.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

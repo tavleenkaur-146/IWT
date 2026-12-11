@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf0f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .form-box {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #c5cfdd;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263e70;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .field {
+            flex: 1;
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ccd3df;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        .choices label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        .choices input {
+            width: auto;
+        }
+
+        button {
+            background: #263e70;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4265a5;
+        }
+
+        .reset {
+            background: #777;
+        }
+
+        @media(max-width: 600px) {
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+
+    <h1>Student Admission Form</h1>
+    <p class="subtitle">Register yourself for admission</p>
+
+    <form>
+
+        <div class="form-row">
+            <div class="field">
+                <label>First Name</label>
+                <input type="text" name="firstName"
+                       placeholder="First name">
+            </div>
+
+            <div class="field">
+                <label>Last Name</label>
+                <input type="text" name="lastName"
+                       placeholder="Last name">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="field">
+                <label>Email Address</label>
+                <input type="email" name="email"
+                       placeholder="example@gmail.com">
+            </div>
+
+            <div class="field">
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile"
+                       placeholder="Mobile number">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="field">
+                <label>Create Password</label>
+                <input type="password" name="password">
+            </div>
+
+            <div class="field">
+                <label>Date of Birth</label>
+                <input type="date" name="dob">
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Gender</label>
+            <div class="choices">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Select Course</label>
+            <select name="course">
+                <option value="">Choose a course</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Interested Subjects</label>
+            <div class="choices">
+                <label><input type="checkbox" name="subject" value="HTML"> HTML</label>
+                <label><input type="checkbox" name="subject" value="CSS"> CSS</label>
+                <label><input type="checkbox" name="subject" value="Java"> Java</label>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Full Address</label>
+            <textarea name="address" rows="4"
+                      placeholder="Enter your address"></textarea>
+        </div>  
+
+        <button type="submit">Submit Application</button>
+        <button type="reset" class="reset">Clear Form</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

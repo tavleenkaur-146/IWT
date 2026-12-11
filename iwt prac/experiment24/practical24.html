@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pink Petal Beauty | Your Beauty World</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff8fb;
+    color: #674858;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --pink: #e991b2;
+    --darkpink: #c95e8c;
+    --lightpink: #fde5ef;
+    --lavender: #eee5fa;
+    --white: #fffafb;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: white;
+    padding: 18px 5%;
+    border-bottom: 1px solid #f6dce7;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #c95e8c;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #674858;
+    margin: 0 10px;
+    font-size: 13px;
+}
+
+.nav-link:hover {
+    color: #d96f9c;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #fde5ef, #f2e9fc);
+    padding: 65px 0;
+}
+
+.hero-content {
+    padding: 35px 8%;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.15;
+    color: #75475d;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #cf6e98;
+    font-style: italic;
+}
+
+.hero p {
+    color: #886d7d;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+    border-radius: 180px 180px 15px 15px;
+}
+
+.tagline {
+    color: #c95e8c;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.pink-btn {
+    display: inline-block;
+    background: #d96f9c;
+    color: white;
+    text-decoration: none;
+    padding: 13px 27px;
+    border-radius: 30px;
+    margin-top: 18px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.pink-btn:hover {
+    background: #b84e7c;
+    color: white;
+}
+
+/* DECORATIVE STRIP */
+
+.strip {
+    background: #d96f9c;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+/* SECTION HEADINGS */
+
+.section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    text-align: center;
+    color: #75475d;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #a38494;
+    font-size: 13px;
+    margin: 12px 0 40px;
+}
+
+.label {
+    color: #cf6e98;
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+/* CATEGORIES */
+
+.category {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    border: 1px solid #f5dce7;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.category img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.category h4 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 18px;
+    color: #a9577b;
+}
+
+.category p {
+    color: #a38494;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+.category:hover {
+    transform: translateY(-7px);
+}
+
+/* PRODUCT SECTION */
+
+.product {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid #f5dce7;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #eacbd9;
+}
+
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 18px;
+    text-align: center;
+}
+
+.product-info h5 {
+    font-family: 'Playfair Display', serif;
+    color: #75475d;
+}
+
+.product-info p {
+    color: #a38494;
+    font-size: 12px;
+}
+
+.price {
+    color: #c95e8c;
+    font-weight: 600;
+}
+
+.product-btn {
+    display: inline-block;
+    background: #fde5ef;
+    color: #a9577b;
+    text-decoration: none;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-size: 11px;
+}
+
+.product-btn:hover {
+    background: #d96f9c;
+    color: white;
+}
+
+/* BEAUTY OFFER */
+
+.offer {
+    background: linear-gradient(120deg, #f8cddd, #e8dcfa);
+    padding: 65px 20px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.offer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+}
+
+.offer span {
+    color: #b94f7d;
+}
+
+/* BEAUTY ROUTINE */
+
+.routine {
+    background: #f4eafa;
+    padding: 65px 0;
+}
+
+.routine img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    display: block;
+}
+
+.routine h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.routine p {
+    color: #8b7182;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+/* REVIEWS */
+
+.review {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    height: 100%;
+    border: 1px solid #f5dce7;
+}
+
+.stars {
+    color: #e5a64c;
+    font-size: 20px;
+}
+
+.review h5 {
+    font-family: 'Playfair Display', serif;
+    margin: 12px 0;
+}
+
+.review p {
+    color: #967b8b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    background: #fce3ed;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+}
+
+.newsletter p {
+    color: #967b8b;
+    font-size: 13px;
+}
+
+.newsletter input {
+    padding: 13px 18px;
+    width: 280px;
+    max-width: 100%;
+    border: 1px solid #e6b9cb;
+    border-radius: 25px;
+    outline: none;
+    background: white;
+}
+
+.newsletter button {
+    border: none;
+    margin: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #75475d;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    color: #ffd6e6;
+}
+
+footer p {
+    font-size: 12px;
+    color: #f5dce7;
+    margin-top: 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .hero {
+        padding: 35px 0;
+        text-align: center;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .hero-img {
+        height: 330px;
+        margin-top: 30px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-heading {
+        font-size: 34px;
+    }
+
+    .category img {
+        height: 180px;
+    }
+
+    .product img {
+        height: 180px;
+    }
+
+    .routine img {
+        height: 280px;
+        margin-bottom: 25px;
+    }
+
+    .routine {
+        padding: 45px 0;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .nav-link {
+        font-size: 10px;
+        margin: 3px 5px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+
+<a class="navbar-brand" href="#">PINK PETAL ♡</a>
+
+<div class="navbar-nav ms-auto flex-row flex-wrap">
+<a class="nav-link" href="#home">HOME</a>
+<a class="nav-link" href="#categories">CATEGORIES</a>
+<a class="nav-link" href="#products">SHOP</a>
+<a class="nav-link" href="#routine">OUR ROUTINE</a>
+<a class="nav-link" href="#contact">CONTACT</a>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-6 hero-content">
+
+<div class="tagline">✿ YOUR LITTLE BEAUTY PARADISE ✿</div>
+
+<h1>
+A little pink,<br>
+a little <span>glow.</span>
+</h1>
+
+<p>
+Welcome to your happy place for skincare,
+makeup and everything pretty. Discover beauty
+essentials that make every day feel special.
+</p>
+
+<a href="#products" class="pink-btn">EXPLORE BEAUTY →</a>
+
+</div>
+
+<div class="col-lg-6">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=900"
+class="hero-img" alt="Pink beauty and skincare collection">
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- STRIP -->
+
+<div class="strip">
+♡ SKINCARE ♡ MAKEUP ♡ SELF LOVE ♡ A LITTLE EVERYDAY MAGIC ♡
+</div>
+
+<!-- CATEGORIES -->
+
+<section class="container section" id="categories">
+
+<div class="label">FIND YOUR FAVOURITE</div>
+<h2 class="section-heading">The Beauty Edit</h2>
+<p class="section-subtitle">Everything you need, all in one pretty place.</p>
+
+<div class="row g-4">
+
+<div class="col-6 col-md-3">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600" alt="Skincare">
+<h4>Skincare</h4>
+<p>Glow from within</p>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600" alt="Lip makeup">
+<h4>Makeup</h4>
+<p>Your beauty, your rules</p>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Beauty essentials">
+<h4>Beauty Tools</h4>
+<p>Little beauty helpers</p>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" alt="Self care products">
+<h4>Self Care</h4>
+<p>Me-time moments</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="container section" id="products">
+
+<div class="label">THE PRETTY PICKS</div>
+<h2 class="section-heading">Bestsellers ♡</h2>
+<p class="section-subtitle">Your new beauty favourites are here.</p>
+
+<div class="row g-4">
+
+<div class="col-6 col-lg-3">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600" alt="Face serum">
+<div class="product-info">
+<h5>Rose Glow Serum</h5>
+<p>Hydrating face serum</p>
+<div class="price">₹599</div>
+<a href="#contact" class="product-btn">DISCOVER</a>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-lg-3">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600" alt="Lip tint">
+<div class="product-info">
+<h5>Cherry Lip Tint</h5>
+<p>Soft rosy finish</p>
+<div class="price">₹399</div>
+<a href="#contact" class="product-btn">DISCOVER</a>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-lg-3">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600" alt="Face cream">
+<div class="product-info">
+<h5>Cloud Cream</h5>
+<p>Daily moisturiser</p>
+<div class="price">₹499</div>
+<a href="#contact" class="product-btn">DISCOVER</a>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-lg-3">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Blush makeup">
+<div class="product-info">
+<h5>Petal Blush</h5>
+<p>Pretty rosy cheeks</p>
+<div class="price">₹449</div>
+<a href="#contact" class="product-btn">DISCOVER</a>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- OFFER -->
+
+<section class="container section">
+<div class="offer">
+<p>♡ SOMETHING PRETTY FOR YOU ♡</p>
+<h2>Your Glow Era <span>Starts Here!</span></h2>
+<p>Enjoy 20% OFF on your first beauty purchase.</p>
+<a href="#products" class="pink-btn">SHOP THE COLLECTION →</a>
+</div>
+</section>
+
+<!-- BEAUTY ROUTINE -->
+
+<section class="routine" id="routine">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=900" alt="Skincare routine">
+</div>
+
+<div class="col-lg-6 p-4">
+<div class="label text-start">YOUR DAILY DOSE OF SELF LOVE</div>
+<h2>Make time for a little you-time.</h2>
+
+<p>
+A good beauty routine is more than just products.
+It's about slowing down, taking care of yourself
+and enjoying the little moments.
+</p>
+
+<p>
+Start with a gentle cleanse, add your favourite
+moisturiser and finish with a little glow.
+Your everyday ritual deserves to feel special.
+</p>
+
+<a href="#products" class="pink-btn">FIND YOUR FAVOURITES</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="container section" id="reviews">
+
+<div class="label">SWEET WORDS</div>
+<h2 class="section-heading">Love From Our Girls ♡</h2>
+<p class="section-subtitle">A little love from our beauty community.</p>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="review">
+<div class="stars">★★★★★</div>
+<h5>Absolutely obsessed!</h5>
+<p>"Everything looks so pretty and the skincare collection is amazing!"</p>
+<strong>— Aanya</strong>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="review">
+<div class="stars">★★★★★</div>
+<h5>My happy place!</h5>
+<p>"The products and the entire aesthetic are just so beautiful."</p>
+<strong>— Meher</strong>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="review">
+<div class="stars">★★★★★</div>
+<h5>So dreamy!</h5>
+<p>"Found my new favourite beauty destination. Love everything here!"</p>
+<strong>— Kiara</strong>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter" id="contact">
+<div class="container">
+
+<h2>Stay Pretty, Stay Glowing ♡</h2>
+<p>Get beauty updates, new launches and special surprises.</p>
+
+<form>
+<input type="email" placeholder="Enter your email address" required>
+<button type="submit" class="pink-btn">SUBSCRIBE</button>
+</form>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<h2>PINK PETAL ♡</h2>
+<p>Your little corner of beauty, skincare and self love.</p>
+
+<div class="my-4">
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Shop</a>
+<a href="#reviews">Reviews</a>
+</div>
+
+<hr>
+
+<p>© 2026 Pink Petal Beauty. All Rights Reserved.</p>
+
+</div>
+</footer>
+
+</body>
+</html>
